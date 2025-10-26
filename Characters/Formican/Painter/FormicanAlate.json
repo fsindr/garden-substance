@@ -1,0 +1,151 @@
+{
+    "format": {
+        "version": "1.0"
+    },
+    "shaders": {
+        "Main shader": {
+            "parameters": {
+                "Common Parameters": {
+                    "ao_intensity": 0.75,
+                    "emissive_intensity": 1,
+                    "horizonFade": 1.2999999523162842,
+                    "nbSamples": 16
+                },
+                "Parallax Occlusion Mapping": {
+                    "maxPOMSamples": 16,
+                    "minPOMSamples": 4,
+                    "pomStrength": 1,
+                    "usePOM": false
+                },
+                "Subsurface Scattering Parameters": {
+                    "sssColor": [
+                        0.7009999752044678,
+                        0.3009999990463257,
+                        0.3050000071525574
+                    ],
+                    "sssEnabled": true,
+                    "sssScale": 0.5,
+                    "sssType": 1
+                }
+            },
+            "shader": "pbr-metal-rough",
+            "shaderInstance": "Main shader"
+        }
+    },
+    "texturesets": {
+        "Antennae": {
+            "shader": "Main shader"
+        },
+        "Carapace": {
+            "shader": "Main shader"
+        },
+        "Chest_Chestpiece": {
+            "shader": "Main shader"
+        },
+        "Chest_Fringe": {
+            "shader": "Main shader"
+        },
+        "Circlet": {
+            "shader": "Main shader"
+        },
+        "Claws": {
+            "shader": "Main shader"
+        },
+        "Eye": {
+            "shader": "Main shader"
+        },
+        "Gaster_Bezel": {
+            "shader": "Main shader"
+        },
+        "Gaster_ClothBridge": {
+            "shader": "Main shader"
+        },
+        "Gaster_ClothFront": {
+            "shader": "Main shader"
+        },
+        "Gaster_ClothRear": {
+            "shader": "Main shader"
+        },
+        "Gaster_HornBezel": {
+            "shader": "Main shader"
+        },
+        "Gaster_Horns": {
+            "shader": "Main shader"
+        },
+        "Gaster_LampBase": {
+            "shader": "Main shader"
+        },
+        "Gaster_LampGem": {
+            "shader": "Main shader"
+        },
+        "Gaster_LampMetal": {
+            "shader": "Main shader"
+        },
+        "Gaster_LampStone": {
+            "shader": "Main shader"
+        },
+        "Gaster_LampTop": {
+            "shader": "Main shader"
+        },
+        "Gaster_Saddle": {
+            "shader": "Main shader"
+        },
+        "Gaster_SaddleBezel": {
+            "shader": "Main shader"
+        },
+        "Girdle": {
+            "shader": "Main shader"
+        },
+        "Joint": {
+            "shader": "Main shader"
+        },
+        "Mouth": {
+            "shader": "Main shader"
+        },
+        "Shoulder_Bezels": {
+            "shader": "Main shader"
+        },
+        "Shoulder_Leather": {
+            "shader": "Main shader"
+        },
+        "Shoulder_Organics": {
+            "shader": "Main shader"
+        },
+        "Shoulder_Pauldron": {
+            "shader": "Main shader"
+        },
+        "Skirt_Coattails": {
+            "shader": "Main shader"
+        },
+        "Skirt_Fringe": {
+            "shader": "Main shader"
+        },
+        "Skirt_Front": {
+            "shader": "Main shader"
+        },
+        "Skirt_Sides": {
+            "shader": "Main shader"
+        },
+        "Sleeve_Cloth": {
+            "shader": "Main shader"
+        },
+        "Sleeve_Glove": {
+            "shader": "Main shader"
+        },
+        "Sleeve_GloveBezel": {
+            "shader": "Main shader"
+        },
+        "Sleeve_GloveClaw": {
+            "shader": "Main shader"
+        },
+        "Unassigned": {
+            "shader": "Main shader"
+        },
+        "Wing": {
+            "shader": "Main shader"
+        },
+        "WingGuard": {
+            "shader": "Main shader"
+        }
+    }
+}

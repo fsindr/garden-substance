@@ -1,0 +1,8 @@
+# Substance auto/backups
+*.autosave
+*.lock
+*.tmp
+*.log
+*.bak
+.DS_Store
+Thumbs.db
